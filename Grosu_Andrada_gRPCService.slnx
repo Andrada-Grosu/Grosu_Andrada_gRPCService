@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../gRPCClient/gRPCClient.csproj" />
+  <Project Path="Grosu_Andrada_gRPCService.csproj" />
+</Solution>
